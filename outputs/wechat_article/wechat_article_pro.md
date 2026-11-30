@@ -152,10 +152,12 @@ DeepMind 的工程路径给了一个非常踏实的启发：真正能跨周期�
 
 ## 04 开源复现、边界与总结
 
-本次开源的 **`agent-world-model-scientist`（`v000` 基线版）** 仅依赖标准科学计算库，包含因果世界模型与真理法庭内核（`src/world_model_scientist/`）、跨时区零前视与严格恰当评分单测（`tests/`），以及每次运行自动生成的单文件离线交互看板 `causal_evolution_dashboard.html`（浏览器打开即可拖动时间轴审计全部边生灭与证伪墓园）。
+本次开源的 **`agent-world-model-scientist`（`v000` 基线版）** 已上线 GitHub（开源地址：`https://github.com/quantskills/agent-world-model-scientist`），仅依赖标准科学计算库，包含因果世界模型与真理法庭内核（`src/world_model_scientist/`）、跨时区零前视与严格恰当评分单测（`tests/`），以及每次运行自动生成的单文件离线交互看板 `causal_evolution_dashboard.html`（浏览器打开即可拖动时间轴审计全部边生灭与证伪墓园）。
 
 ```bash
-# 1. 安装基础依赖
+# 1. 克隆仓库并安装基础依赖
+git clone https://github.com/quantskills/agent-world-model-scientist.git
+cd agent-world-model-scientist
 pip install -r requirements.txt
 
 # 2. 离线合成因果断裂对照实验（零密钥开箱运行，自动生成交互式 HTML 看板）
