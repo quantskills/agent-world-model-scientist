@@ -1,0 +1,120 @@
+{
+  "source_name": "pandadata (cached)",
+  "start_date": "2022-08-17",
+  "end_date": "2026-11-26",
+  "targets": [
+    "CSI300",
+    "CSI1000",
+    "DIVIDEND",
+    "GOLD",
+    "COPPER",
+    "US_QQQ"
+  ],
+  "rsi_metrics": {
+    "total_return": 0.241994,
+    "cagr": 0.054129,
+    "annual_vol": 0.048758,
+    "sharpe": 1.1056,
+    "sortino": 1.0854,
+    "calmar": 0.8661,
+    "max_drawdown": -0.062495,
+    "win_rate": 0.5398,
+    "avg_gross_exposure": 0.4279,
+    "avg_daily_turnover": 0.1201,
+    "total_cost_drag": 0.124465,
+    "n_days": 1036
+  },
+  "static_metrics": {
+    "total_return": 0.142172,
+    "cagr": 0.032863,
+    "annual_vol": 0.032557,
+    "sharpe": 1.0095,
+    "sortino": 1.1659,
+    "calmar": 0.7681,
+    "max_drawdown": -0.042787,
+    "win_rate": 0.499,
+    "avg_gross_exposure": 0.2144,
+    "avg_daily_turnover": 0.056,
+    "total_cost_drag": 0.057999,
+    "n_days": 1036
+  },
+  "benchmark_metrics": {
+    "total_return": 0.309678,
+    "cagr": 0.067823,
+    "annual_vol": 0.122253,
+    "sharpe": 0.5981,
+    "sortino": 0.5618,
+    "calmar": 0.3301,
+    "max_drawdown": -0.205462,
+    "win_rate": 0.5434,
+    "avg_gross_exposure": 1.0,
+    "avg_daily_turnover": 0.001,
+    "total_cost_drag": 0.001,
+    "n_days": 1036
+  },
+  "surprise_summary": {
+    "rsi_mean_surprise": 0.746,
+    "static_mean_surprise": 0.7486,
+    "surprise_reduction_pct": 0.34,
+    "rsi_mean_nll": 0.6955,
+    "static_mean_nll": 0.6954,
+    "rsi_mean_brier": 0.2509,
+    "static_mean_brier": 0.2509,
+    "rsi_hit_rate": 0.5233,
+    "static_hit_rate": 0.5121,
+    "total_evolutions": 35,
+    "final_version": 36,
+    "per_target": {
+      "CSI300": {
+        "rsi_mean_surprise": 0.7389,
+        "static_mean_surprise": 0.7435,
+        "surprise_reduction_pct": 0.62,
+        "active_edges": 1,
+        "falsified_edges": 2
+      },
+      "CSI1000": {
+        "rsi_mean_surprise": 0.7523,
+        "static_mean_surprise": 0.7458,
+        "surprise_reduction_pct": -0.86,
+        "active_edges": 3,
+        "falsified_edges": 5
+      },
+      "DIVIDEND": {
+        "rsi_mean_surprise": 0.7438,
+        "static_mean_surprise": 0.7406,
+        "surprise_reduction_pct": -0.44,
+        "active_edges": 0,
+        "falsified_edges": 3
+      },
+      "GOLD": {
+        "rsi_mean_surprise": 0.7411,
+        "static_mean_surprise": 0.7462,
+        "surprise_reduction_pct": 0.68,
+        "active_edges": 2,
+        "falsified_edges": 4
+      },
+      "COPPER": {
+        "rsi_mean_surprise": 0.7471,
+        "static_mean_surprise": 0.7674,
+        "surprise_reduction_pct": 2.64,
+        "active_edges": 2,
+        "falsified_edges": 6
+      },
+      "US_QQQ": {
+        "rsi_mean_surprise": 0.7528,
+        "static_mean_surprise": 0.7479,
+        "surprise_reduction_pct": -0.65,
+        "active_edges": 2,
+        "falsified_edges": 4
+      }
+    }
+  },
+  "latest_weights": {
+    "CSI300": 0.0217,
+    "CSI1000": 0.0173,
+    "DIVIDEND": 0.0234,
+    "GOLD": 0.0342,
+    "COPPER": 0.0303,
+    "US_QQQ": 0.0237
+  }
+}

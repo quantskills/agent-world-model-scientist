@@ -1,0 +1,151 @@
+# Representative Cross-Market Universe Configuration
+# Markets: US Equities & Macro ETFs + China Commodity Futures + China A-Share Indices & Bond ETF
+# All data sourced via PandaData Python SDK.
+
+universe:
+  a_share_indices:
+    - id: CSI300
+      symbol: "000300.SH"
+      name_zh: "沪深300"
+      name_en: "CSI 300"
+      role: target_and_feature
+    - id: CSI1000
+      symbol: "000852.SH"
+      name_zh: "中证1000"
+      name_en: "CSI 1000"
+      role: target_and_feature
+    - id: DIVIDEND
+      symbol: "000922.SH"
+      name_zh: "中证红利"
+      name_en: "CSI Dividend"
+      role: target_and_feature
+    - id: CHINEXT
+      symbol: "399006.SZ"
+      name_zh: "创业板指"
+      name_en: "ChiNext"
+      role: feature
+
+  a_share_etfs:
+    - id: CN_BOND
+      symbol: "511260.SH"
+      name_zh: "十年国债ETF"
+      name_en: "China 10Y CGB ETF"
+      role: feature
+
+  commodities_futures:
+    - id: GOLD
+      underlying_symbol: "AU"
+      name_zh: "沪金主力(后复权)"
+      name_en: "SHFE Gold Dominant"
+      role: target_and_feature
+    - id: COPPER
+      underlying_symbol: "CU"
+      name_zh: "沪铜主力(后复权)"
+      name_en: "SHFE Copper Dominant"
+      role: target_and_feature
+    - id: CRUDE
+      underlying_symbol: "SC"
+      name_zh: "原油主力(后复权)"
+      name_en: "INE Crude Oil Dominant"
+      role: feature
+    - id: REBAR
+      underlying_symbol: "RB"
+      name_zh: "螺纹钢主力(后复权)"
+      name_en: "SHFE Rebar Dominant"
+      role: feature
+    - id: IRON_ORE
+      underlying_symbol: "I"
+      name_zh: "铁矿石主力(后复权)"
+      name_en: "DCE Iron Ore Dominant"
+      role: feature
+    - id: SILVER
+      underlying_symbol: "AG"
+      name_zh: "沪银主力(后复权)"
+      name_en: "SHFE Silver Dominant"
+      role: feature
+
+  us_etfs:
+    - id: US_SPY
+      symbol: "SPY"
+      name_zh: "标普500 ETF"
+      name_en: "S&P 500 ETF"
+      role: feature
+    - id: US_QQQ
+      symbol: "QQQ"
+      name_zh: "纳斯达克100 ETF"
+      name_en: "Nasdaq-100 ETF"
+      role: target_and_feature
+    - id: US_IWM
+      symbol: "IWM"
+      name_zh: "罗素2000 ETF"
+      name_en: "Russell 2000 ETF"
+      role: feature
+    - id: US_TLT
+      symbol: "TLT"
+      name_zh: "20年期美债 ETF"
+      name_en: "US 20Y+ Treasury ETF"
+      role: feature
+    - id: US_UUP
+      symbol: "UUP"
+      name_zh: "美元指数 ETF"
+      name_en: "US Dollar Index ETF"
+      role: feature
+    - id: US_GLD
+      symbol: "GLD"
+      name_zh: "国际黄金 ETF"
+      name_en: "SPDR Gold ETF"
+      role: feature
+    - id: US_USO
+      symbol: "USO"
+      name_zh: "国际原油 ETF"
+      name_en: "US Oil ETF"
+      role: feature
+    - id: US_FXI
+      symbol: "FXI"
+      name_zh: "海外中国大盘 ETF"
+      name_en: "iShares China Large-Cap ETF"
+      role: feature
+
+# Target assets predicted and traded in the shadow arena
+# Representative mix spanning US Equities + Commodities + China A-Shares
+targets:
+  - CSI300
+  - CSI1000
+  - DIVIDEND
+  - GOLD
+  - COPPER
+  - US_QQQ
+
+# Naive prior world model (Generation 0 / v1) intentionally starts with simple textbook hypotheses
+# so the Scientist RSI engine can empirically falsify bad links and discover real regime-specific links.
+initial_prior_edges:
+  - {source: us_qqq_ret1, target: CSI300, lag: 0, gate: all, rationale: "Overnight US tech risk appetite spills over to China large caps"}
+  - {source: us_fxi_gap, target: CSI300, lag: 0, gate: all, rationale: "Offshore China ETF gap leads onshore A-share open/close"}
+  - {source: cn_turnover_z, target: CSI1000, lag: 0, gate: all, rationale: "Domestic turnover surge fuels small-cap momentum"}
+  - {source: us_uup_ret5, target: GOLD, lag: 0, gate: all, rationale: "Stronger US dollar pressures gold"}
+  - {source: us_tlt_ret5, target: GOLD, lag: 0, gate: all, rationale: "Falling US long yields (rising TLT) support gold"}
+  - {source: cmd_ferrous_pulse, target: COPPER, lag: 0, gate: all, rationale: "China industrial ferrous demand co-moves with copper"}
+  - {source: cn_bond_bid, target: DIVIDEND, lag: 0, gate: all, rationale: "Falling China yields support high-dividend equities"}
+  - {source: us_tlt_ret5, target: US_QQQ, lag: 0, gate: all, rationale: "Long-duration US tech benefits from falling Treasury yields"}
+
+rsi_config:
+  warmup_days: 120
+  lookback_window: 220
+  val_window: 60
+  purge_gap: 5
+  surprise_ema_alpha: 0.12
+  surprise_trigger_quantile: 0.84
+  surprise_trigger_floor: 0.90
+  min_days_between_evolutions: 30
+  max_edges_per_target: 3
+  mdl_penalty: 0.095
+  sharpe_weight: 0.025
+  min_objective_improvement: 0.018
+  rls_forgetting_factor: 0.985
+  cost_bps_one_way: 10.0
+  max_single_weight: 0.35
+  max_gross_leverage: 1.0
+  humility_gamma: 1.15
+  humility_baseline: 0.82
+  allow_short: false
+

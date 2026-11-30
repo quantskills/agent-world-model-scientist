@@ -1,0 +1,300 @@
+{
+  "as_of_date": "2026-11-26",
+  "source": "pandadata (cached)",
+  "model_version": 36,
+  "regime": "high_vol",
+  "mean_humility_throttle": 0.8981,
+  "latest_surprise": 0.7171,
+  "latest_ema_surprise": 0.8545,
+  "active_edges_count": 10,
+  "falsified_edges_count": 24,
+  "forecasts": {
+    "CSI300": {
+      "date": "2026-11-26",
+      "target": "CSI300",
+      "model_version": 36,
+      "regime": "high_vol",
+      "pred_mean": -0.0026032894899635944,
+      "pred_std": 0.009185765988571747,
+      "aleatoric_std": 0.009064999600561239,
+      "epistemic_std": 0.0014846141042796437,
+      "prob_up": 0.3884333031373378,
+      "edge_contributions": {
+        "e01_us_qqq_ret1_to_CSI300_l0_all": -0.0002510616817937779
+      }
+    },
+    "CSI1000": {
+      "date": "2026-11-26",
+      "target": "CSI1000",
+      "model_version": 36,
+      "regime": "high_vol",
+      "pred_mean": -0.0024608393822572712,
+      "pred_std": 0.025909597598424407,
+      "aleatoric_std": 0.025538810715254174,
+      "epistemic_std": 0.004367653255776891,
+      "prob_up": 0.46216618714160523,
+      "edge_contributions": {
+        "e212_cmd_oi_pressure_to_CSI1000_l0_neg_only": -0.0,
+        "e764_us_fxi_gap_to_CSI1000_l0_high_vol": 0.0012801936471524347,
+        "e809_us_qqq_ret1_to_CSI1000_l0_neg_only": -0.0007410330294097061
+      }
+    },
+    "DIVIDEND": {
+      "date": "2026-11-26",
+      "target": "DIVIDEND",
+      "model_version": 36,
+      "regime": "high_vol",
+      "pred_mean": -0.0006329181067491712,
+      "pred_std": 0.007575845054947425,
+      "aleatoric_std": 0.007465164689327705,
+      "epistemic_std": 0.001290249765660179,
+      "prob_up": 0.4667094067533987,
+      "edge_contributions": {}
+    },
+    "GOLD": {
+      "date": "2026-11-26",
+      "target": "GOLD",
+      "model_version": 36,
+      "regime": "high_vol",
+      "pred_mean": -0.003886091851908058,
+      "pred_std": 0.024317723927202675,
+      "aleatoric_std": 0.02334546550579205,
+      "epistemic_std": 0.006807417815700679,
+      "prob_up": 0.43651737535973584,
+      "edge_contributions": {
+        "e05_us_tlt_ret5_to_GOLD_l0_all": 0.0007637505229655421,
+        "e137_cmd_ferrous_pulse_to_GOLD_l0_high_vol": -0.0016498423748736
+      }
+    },
+    "COPPER": {
+      "date": "2026-11-26",
+      "target": "COPPER",
+      "model_version": 36,
+      "regime": "high_vol",
+      "pred_mean": -0.0009515691899215297,
+      "pred_std": 0.014862161949704229,
+      "aleatoric_std": 0.014727665581316489,
+      "epistemic_std": 0.001994924646231501,
+      "prob_up": 0.4744746440293943,
+      "edge_contributions": {
+        "e742_us_qqq_mom5_to_COPPER_l0_high_vol": -0.00026681630677939417,
+        "e935_us_qqq_ret1_to_COPPER_l0_neg_only": -0.0008502900313511117
+      }
+    },
+    "US_QQQ": {
+      "date": "2026-11-26",
+      "target": "US_QQQ",
+      "model_version": 36,
+      "regime": "high_vol",
+      "pred_mean": -0.0007015388940491368,
+      "pred_std": 0.028580541595614448,
+      "aleatoric_std": 0.027707444183011576,
+      "epistemic_std": 0.007010341984806841,
+      "prob_up": 0.49020853319170854,
+      "edge_contributions": {
+        "e733_cmd_gold_mom10_to_US_QQQ_l2_high_vol": 0.001710039009020021,
+        "e858_us_fxi_gap_to_US_QQQ_l2_neg_only": -0.0
+      }
+    }
+  },
+  "epistemic_target_weights": {
+    "CSI300": 0.0217,
+    "CSI1000": 0.0173,
+    "DIVIDEND": 0.0234,
+    "GOLD": 0.0342,
+    "COPPER": 0.0303,
+    "US_QQQ": 0.0237
+  },
+  "recent_theory_evolutions": [
+    {
+      "date": "2026-06-01",
+      "target": "DIVIDEND",
+      "from_version": 31,
+      "to_version": 32,
+      "trigger_surprise": 0.9585241915260672,
+      "mutation_type": "PRUNE_FALSIFIED_EDGE",
+      "summary": "Falsified & pruned `cn_defense_spread` -> `DIVIDEND` (rolling_credit=-0.001)",
+      "added_edges": [],
+      "pruned_edges": [
+        {
+          "edge_id": "e383_cn_defense_spread_to_DIVIDEND_l1_high_vol",
+          "source": "cn_defense_spread",
+          "target": "DIVIDEND",
+          "lag": 1,
+          "gate": "high_vol",
+          "weight": -0.00041152607328884613,
+          "variance": 1.539543133893344e-06,
+          "status": "falsified",
+          "rationale": "Discovered via residual autopsy (CN): cn_defense_spread (lag=1, gate=high_vol) exhibits negative causal signal (|t|=2.60)",
+          "born_version": 19,
+          "born_date": "2024-07-10",
+          "falsified_version": 32,
+          "falsified_date": "2026-06-01",
+          "cumulative_credit": -3.9378588895574245,
+          "rolling_credit": -0.001030446063311732,
+          "observations": 456,
+          "hit_count": 65
+        }
+      ],
+      "old_objective": 1.0731404923609809,
+      "new_objective": 1.007930405066047,
+      "oos_surprise_before": 0.7724092191024836,
+      "oos_surprise_after": 0.7544061299848142,
+      "oos_sharpe_before": -2.6821409860722856,
+      "oos_sharpe_after": -1.1457348838104853,
+      "accepted": true
+    },
+    {
+      "date": "2026-06-11",
+      "target": "US_QQQ",
+      "from_version": 32,
+      "to_version": 33,
+      "trigger_surprise": 0.9132451437996643,
+      "mutation_type": "ADD_CAUSAL_EDGE",
+      "summary": "Discovered new edge `us_fxi_gap` (lag=2, gate=neg_only, |t|=3.52) -> `US_QQQ`",
+      "added_edges": [
+        {
+          "edge_id": "e858_us_fxi_gap_to_US_QQQ_l2_neg_only",
+          "source": "us_fxi_gap",
+          "target": "US_QQQ",
+          "lag": 2,
+          "gate": "neg_only",
+          "weight": 0.0,
+          "variance": 0.0001,
+          "status": "probation",
+          "rationale": "Discovered via residual autopsy (US): us_fxi_gap (lag=2, gate=neg_only) exhibits negative causal signal (|t|=3.52)",
+          "born_version": 33,
+          "born_date": "2026-06-11",
+          "falsified_version": null,
+          "falsified_date": null,
+          "cumulative_credit": 0.0,
+          "rolling_credit": 0.0,
+          "observations": 0,
+          "hit_count": 0
+        }
+      ],
+      "pruned_edges": [],
+      "old_objective": 0.8587238857518397,
+      "new_objective": 0.836899111052916,
+      "oos_surprise_before": 0.7385210922625254,
+      "oos_surprise_after": 0.7210325125439951,
+      "oos_sharpe_before": 4.118678927701391,
+      "oos_sharpe_after": 4.498709461189022,
+      "accepted": true
+    },
+    {
+      "date": "2026-08-31",
+      "target": "GOLD",
+      "from_version": 33,
+      "to_version": 34,
+      "trigger_surprise": 0.9089190593883908,
+      "mutation_type": "ADD_CAUSAL_EDGE",
+      "summary": "Discovered new edge `cmd_gold_mom10` (lag=0, gate=low_vol, |t|=2.31) -> `GOLD`",
+      "added_edges": [
+        {
+          "edge_id": "e895_cmd_gold_mom10_to_GOLD_l0_low_vol",
+          "source": "cmd_gold_mom10",
+          "target": "GOLD",
+          "lag": 0,
+          "gate": "low_vol",
+          "weight": 0.0,
+          "variance": 0.0001,
+          "status": "probation",
+          "rationale": "Discovered via residual autopsy (Commodity): cmd_gold_mom10 (lag=0, gate=low_vol) exhibits negative causal signal (|t|=2.31)",
+          "born_version": 34,
+          "born_date": "2026-08-31",
+          "falsified_version": null,
+          "falsified_date": null,
+          "cumulative_credit": 0.0,
+          "rolling_credit": 0.0,
+          "observations": 0,
+          "hit_count": 0
+        }
+      ],
+      "pruned_edges": [],
+      "old_objective": 0.9224388490529425,
+      "new_objective": 0.8960639420242011,
+      "oos_surprise_before": 0.6631283089409057,
+      "oos_surprise_after": 0.6548656063220889,
+      "oos_sharpe_before": -0.007932373047478554,
+      "oos_sharpe_after": 0.6769975148519783,
+      "accepted": true
+    },
+    {
+      "date": "2026-11-05",
+      "target": "GOLD",
+      "from_version": 34,
+      "to_version": 35,
+      "trigger_surprise": 0.9295330054805273,
+      "mutation_type": "PRUNE_FALSIFIED_EDGE",
+      "summary": "Falsified & pruned `cmd_gold_mom10` -> `GOLD` (rolling_credit=-0.024)",
+      "added_edges": [],
+      "pruned_edges": [
+        {
+          "edge_id": "e895_cmd_gold_mom10_to_GOLD_l0_low_vol",
+          "source": "cmd_gold_mom10",
+          "target": "GOLD",
+          "lag": 0,
+          "gate": "low_vol",
+          "weight": -0.0023226277731561015,
+          "variance": 5.928862909545086e-06,
+          "status": "falsified",
+          "rationale": "Discovered via residual autopsy (Commodity): cmd_gold_mom10 (lag=0, gate=low_vol) exhibits negative causal signal (|t|=2.31)",
+          "born_version": 34,
+          "born_date": "2026-08-31",
+          "falsified_version": 35,
+          "falsified_date": "2026-11-05",
+          "cumulative_credit": -1.600226181162512,
+          "rolling_credit": -0.023622534745211844,
+          "observations": 42,
+          "hit_count": 13
+        }
+      ],
+      "old_objective": 0.9361219100858076,
+      "new_objective": 0.9036052304477121,
+      "oos_surprise_before": 0.6397556463746459,
+      "oos_surprise_after": 0.6315311816125833,
+      "oos_sharpe_before": -0.847900962860899,
+      "oos_sharpe_after": -0.04336021659927503,
+      "accepted": true
+    },
+    {
+      "date": "2026-11-18",
+      "target": "COPPER",
+      "from_version": 35,
+      "to_version": 36,
+      "trigger_surprise": 0.940761451505126,
+      "mutation_type": "ADD_CAUSAL_EDGE",
+      "summary": "Discovered new edge `us_qqq_ret1` (lag=0, gate=neg_only, |t|=4.00) -> `COPPER`",
+      "added_edges": [
+        {
+          "edge_id": "e935_us_qqq_ret1_to_COPPER_l0_neg_only",
+          "source": "us_qqq_ret1",
+          "target": "COPPER",
+          "lag": 0,
+          "gate": "neg_only",
+          "weight": 0.0,
+          "variance": 0.0001,
+          "status": "probation",
+          "rationale": "Discovered via residual autopsy (US): us_qqq_ret1 (lag=0, gate=neg_only) exhibits positive causal signal (|t|=4.00)",
+          "born_version": 36,
+          "born_date": "2026-11-18",
+          "falsified_version": null,
+          "falsified_date": null,
+          "cumulative_credit": 0.0,
+          "rolling_credit": 0.0,
+          "observations": 0,
+          "hit_count": 0
+        }
+      ],
+      "pruned_edges": [],
+      "old_objective": 0.9129402820333492,
+      "new_objective": 0.7639265407696176,
+      "oos_surprise_before": 0.6136308404797037,
+      "oos_surprise_after": 0.569651262724257,
+      "oos_sharpe_before": -1.4939347813090034,
+      "oos_sharpe_after": 1.982826540223262,
+      "accepted": true
+    }
+  ]
+}
