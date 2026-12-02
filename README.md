@@ -8,12 +8,22 @@
 
 [简体中文](README.md) | [English](README.en.md)
 
+[![Axiom-1 Live](https://img.shields.io/badge/Axiom--1-在线仿真观测%20%E2%86%97-09090b?style=flat)](https://wt.quant789.com/)
 [![QuantSkills](https://img.shields.io/badge/QuantSkills-Catalog%20Contract%20v2-2563eb)](AGENTS.md)
 [![Paradigm](https://img.shields.io/badge/Paradigm-World%20Model%20%C3%97%20Causal%20%C3%97%20RSI-6366f1)](references/causal_methodology.md)
 [![Markets](https://img.shields.io/badge/Cross--Market-US%20%7C%20Commodities%20%7C%20A--Shares-10b981)](references/universe_config.yaml)
 [![Data](https://img.shields.io/badge/Data%20Engine-PandaData%20SDK-f59e0b)](references/source_boundary.md)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-334155)](requirements.txt)
 [![License](https://img.shields.io/badge/License-GPL--3.0--only-2563eb)](LICENSE)
+
+> [!TIP]
+> **◈ Axiom-1 在线仿真观测窗口（PandaAI × 松鼠Quant）已开放**：
+> 本仓库为开源研究基线版（`Axiom-0 / v000`）。基于同一自进化因果世界模型范式持续演进的在线生产型号 **Axiom-1**（3 × 100W 跨资产虚拟仿真、动态多层因果图谱与真理法庭审计）现已提供纯只读在线观测：
+> - **主页与原理概览**：[https://wt.quant789.com/](https://wt.quant789.com/)
+> - **实时仿真观测看板**：[https://wt.quant789.com/terminal](https://wt.quant789.com/terminal)
+> - **联合出品**：[PandaAI](https://www.pandaaiquant.com/) × [松鼠Quant](https://quant789.com)
+>
+> *声明：在线仿真页面展示的全部净值与交易均运行于虚拟仿真环境，仅用于模型研究与运行观察，非真实资金账户，不构成任何投资建议。*
 
 ---
 

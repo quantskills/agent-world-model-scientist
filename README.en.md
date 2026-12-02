@@ -8,12 +8,22 @@
 
 [简体中文](README.md) | [English](README.en.md)
 
+[![Axiom-1 Live](https://img.shields.io/badge/Axiom--1-Live%20Simulation%20%E2%86%97-09090b?style=flat)](https://wt.quant789.com/)
 [![QuantSkills](https://img.shields.io/badge/QuantSkills-Catalog%20Contract%20v2-2563eb)](AGENTS.md)
 [![Paradigm](https://img.shields.io/badge/Paradigm-World%20Model%20%C3%97%20Causal%20%C3%97%20RSI-6366f1)](references/causal_methodology.md)
 [![Markets](https://img.shields.io/badge/Cross--Market-US%20%7C%20Commodities%20%7C%20A--Shares-10b981)](references/universe_config.yaml)
 [![Data](https://img.shields.io/badge/Data%20Engine-PandaData%20SDK-f59e0b)](references/source_boundary.md)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-334155)](requirements.txt)
 [![License](https://img.shields.io/badge/License-GPL--3.0--only-2563eb)](LICENSE)
+
+> [!TIP]
+> **◈ Axiom-1 Live Simulation Observation Window (PandaAI × 松鼠Quant)**:
+> This repository is the open-source research baseline (`Axiom-0 / v000`). The production-evolved model **Axiom-1** (3 × 100W cross-asset virtual simulation, dynamic multi-layer causal graph, and Truth Court audit log) is now live for public read-only observation:
+> - **Overview & Architecture**: [https://wt.quant789.com/](https://wt.quant789.com/)
+> - **Live Simulation Dashboard**: [https://wt.quant789.com/terminal](https://wt.quant789.com/terminal)
+> - **Co-Presented By**: [PandaAI](https://www.pandaaiquant.com/) × [松鼠Quant](https://quant789.com)
+>
+> *Disclaimer: All balances, equity curves, and trades shown are virtual simulations for model research and observation only — not real-money accounts and not investment advice.*
 
 ---
 
