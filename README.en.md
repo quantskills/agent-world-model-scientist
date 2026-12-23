@@ -207,3 +207,9 @@ agent-world-model-scientist/
 5. Tilmann Gneiting & Adrian E. Raftery, *Strictly Proper Scoring Rules, Prediction, and Estimation*, JASA (2007).
 
 > **Research Boundary & Disclaimer**: All code, causal graphs, probabilistic forecasts, and out-of-sample replay diagnostics in this repository are strictly for quantitative research, architecture exploration, and open-source technical exchange. Nothing herein constitutes investment advice, return guarantees, or live trading instructions. Historical out-of-sample results do not guarantee future performance. Licensed under `GPL-3.0-only`.
+
+## Offline article
+
+Keep the HTML next to its images_pro directory. Run `python outputs/wechat_article/standalone.py` from the repository root to rebuild wechat_article_standalone.html with all images and animations embedded. This offline tool refuses to overwrite an existing file.
+
+[abgyjaguo](https://github.com/abgyjaguo) maintains the QuantSkills release.

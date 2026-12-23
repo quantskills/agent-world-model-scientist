@@ -228,3 +228,9 @@ agent-world-model-scientist/
 5. Tilmann Gneiting & Adrian E. Raftery, *Strictly Proper Scoring Rules, Prediction, and Estimation*, JASA (2007).
 
 > **研究边界与免责声明**：本仓库所有代码、方法论、因果图谱、样本外回放数据与交互看板仅用于二级市场量化研究、交易系统架构探索与开源技术交流，不构成任何证券、期货或金融衍生品的投资建议、收益承诺或具体实盘指令。历史样本外表现受限于特定时间窗口与模型假设，不代表未来市场表现。本项目遵循 `GPL-3.0-only` 开源协议。
+
+## 离线复制文章
+
+文章 HTML 与同目录下的 `images_pro` 一起使用。如需单文件版本，请在仓库根目录运行 `python outputs/wechat_article/standalone.py`，再打开同目录生成的 `wechat_article_standalone.html`。脚本只读取随包图片，保留所有动画，不覆盖已有文件。
+
+QuantSkills 发布维护者为 [abgyjaguo](https://github.com/abgyjaguo)。
